@@ -64,6 +64,9 @@ class QiyuSpringBootPlugin implements Plugin<Project> {
             enabled = false
         }
 
+//        project.tasks.register("prepareKotlinBuildScriptModel"){}
+
+
 
         def publicationsClosure = {
             maven(MavenPublication) {
@@ -140,6 +143,9 @@ class QiyuSpringBootPlugin implements Plugin<Project> {
                 useJUnitPlatform()
                 enabled = false
             }
+
+            it.tasks.register("prepareKotlinBuildScriptModel"){}
+
 
             def subProjectPublicationsClosure = {
                 maven(MavenPublication) {
