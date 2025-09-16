@@ -12,6 +12,6 @@ class SpringBootPluginExtension {
     String sourceJarArchiveClassifier = 'sources'
     String docJarArchiveClassifier = 'javadoc'
     String springbootVersion = '3.5.5'
-    String dependencyManagementPluginVersion = '1.0.15.RELEASE'
+    String dependencyManagementPluginVersion = '1.1.7'
 }
 
